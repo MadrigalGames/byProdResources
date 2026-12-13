@@ -1,0 +1,11 @@
+# Build output
+build/
+zig-out/
+.zig-cache/
+zig-cache/
+[Bb]in/
+[Oo]bj/
+
+# OS cruft
+Thumbs.db
+.DS_Store
